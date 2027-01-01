@@ -61,12 +61,12 @@ Defterin ürettiği dosyalar (`HotelBooking_Weka.arff`, `bolum3_islemler.arff`, 
 
 **Proje 2**
 
-1. Defteri Colab'da açın: [Colab bağlantısı eklenecek]
+1. Defteri Colab'da açın: https://colab.research.google.com/drive/1yipVrtDrvt3IIPXG9SDK0x9Ik6AfFPjo#scrollTo=h074
 2. Veri aynı adresten otomatik indirilir. **Çalışma Zamanı → Tümünü çalıştır.** Yerel bilgisayarda (Python 3.12, scikit-learn 1.6.1) bütün defter yaklaşık 61 dakika sürdü; Colab süresi farklı olabilir.
 3. Her adım süresiyle birlikte `proje2_gunluk.txt` dosyasına yazılır; depodaki dosya bu çalıştırmanın günlüğüdür.
 4. Sunum tek dosyadır ve internetsiz açılır. Tuşlar: sağ/sol ok slayt, `N` konuşma notu, `F` tam ekran.
 
-**Proje 2 sunum videosu:** [bağlantı eklenecek]
+**Proje 2 sunum videosu:** https://drive.google.com/file/d/1AJKGYGSrITrx7zguniRsUkL5p0Fi4XWg/view?usp=sharing
 
 
 
