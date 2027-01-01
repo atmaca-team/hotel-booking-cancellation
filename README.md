@@ -110,7 +110,7 @@ Sonuçlar ortalama ± standart sapma olarak verilmiştir; ana ölçüt iptal sı
 | **Melisa LOTFIAZAR** | 2.1, 2.2, 2.3, 2.4, 2.5 | Beş modelin (baseline, karar ağacı, k-NN, rastgele orman, gradyan artırma) aynı 25 bölmede karşılaştırılması, ortalama ± std tablosu ve kutu grafikleri, ölçüt seçiminin gerekçesi; kopya satır ve şüpheli sütun ek kontrolleri; karar ağacının `export_text` ile yorumu; `GridSearchCV.best_score_` ile iç içe ÇD karşılaştırması; McNemar ve 5×2 ÇD t-testi; seçim kuralının yazılması, seçilen modelin ve Proje 2 dosyalarının (`p1_hat.joblib`, `p1_protokol.json`) hazırlanması; bu bölümlerin yorumları | 2.1, 2.2, 2.3, 2.4, 2.5 |
 | **WAIL ABDULRAQEB MOHAMMED NOMAN** | 3.1, 3.2, 3.3, 3.4, E1.1, E1.2, E1.3 | Veri küpünün kurulması (roll-up, drill-down) ve Simpson paradoksu kontrolü; B seçeneğinin gerekçesi, sayısal sütunların ayrıklaştırılması ve işlem tablosunun ARFF olarak kaydedilmesi; Apriori ile hedefe yönelik kuralların çıkarılması, güven/lift/Kulczynski karşılaştırması, nadir kategori analizi ve model önemiyle karşılaştırma; Weka Apriori ile kontrol; `ccp_alpha` budama eğrisi, rastgele ormanda doyum eğrisi (OOB ve test hatası), rastgele sütunla Gini ve permütasyon öneminin karşılaştırılması; bu bölümlerin yorumları | 3.1–3.4, E1.1–E1.3 |
 
-**Not:** Tablodaki bölümler yalnızca iş bölümünü ve sunum paylaşımını gösteriyor; bütün bölümlerde dört üye de kod, analiz ve yorum aşamalarına katkıda bulundu. Katkılarımız GitHub commit geçmişimizle tutarlıdır.
+**Not:** Tablodaki bölümler yalnızca iş bölümünü ve sunum paylaşımını gösteriyor; bütün bölümlerde dört üye de kod, analiz ve yorum aşamalarına katkıda bulundu. 
 
 ### Proje 2
 
