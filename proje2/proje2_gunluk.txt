@@ -1,0 +1,39 @@
+[19:08:40 |      0 sn] Defter başladı, tohum = 42
+[19:08:41 |      1 sn] Veri okundu (internet): 119390 satır, 32 sütun
+[19:17:25 |    524 sn] Proje 1 düzeni: F1 0.7166 ± 0.0043, ROC-AUC 0.8890 ± 0.0020 (25 bölme, 522 sn)
+[19:25:52 |   1032 sn] Gruplu düzen: F1 0.6485 ± 0.0192, ROC-AUC 0.8478 ± 0.0090 (25 bölme, 508 sn)
+[19:28:01 |   1161 sn] Kopyasız veri: F1 0.4600 ± 0.0052, ROC-AUC 0.7941 ± 0.0008 (10 bölme, 129 sn)
+[19:30:09 |   1288 sn] Kopyasız veri, gruplu: F1 0.4478 ± 0.0047, ROC-AUC 0.7882 ± 0.0036 (10 bölme, 127 sn)
+[19:33:34 |   1494 sn] Acente kodu 'eksik' sayıldı: F1 0.6486 ± 0.0170, ROC-AUC 0.8473 ± 0.0075 (10 bölme, 204 sn)
+[19:43:02 |   2061 sn] Budama eğrisi bitti: 14 alfa x 10 bölme
+[19:57:39 |   2939 sn] Budamada iç seçim bitti
+[19:57:41 |   2940 sn] Hopkins: ölçekli veri 0.015 ± 0.012
+[19:58:00 |   2960 sn] k=2: SSE 79132, siluet 0.228 ± 0.004, kararlılık 0.598 ± 0.295
+[19:58:11 |   2971 sn] k=3: SSE 63084, siluet 0.276 ± 0.004, kararlılık 0.899 ± 0.134
+[19:58:23 |   2982 sn] k=4: SSE 51104, siluet 0.287 ± 0.002, kararlılık 0.977 ± 0.044
+[19:58:34 |   2994 sn] k=5: SSE 45073, siluet 0.287 ± 0.002, kararlılık 0.787 ± 0.190
+[19:58:46 |   3005 sn] k=6: SSE 40314, siluet 0.254 ± 0.001, kararlılık 0.786 ± 0.227
+[19:58:59 |   3019 sn] k=7: SSE 36144, siluet 0.274 ± 0.002, kararlılık 0.656 ± 0.231
+[19:59:13 |   3033 sn] k=8: SSE 32349, siluet 0.279 ± 0.002, kararlılık 0.852 ± 0.137
+[20:02:38 |   3238 sn] k seçiminin duyarlılık kontrolü bitti
+[20:02:44 |   3244 sn] DBSCAN: eps 0.56, min_samples 10
+[20:03:47 |   3306 sn] Yöntem karşılaştırması bitti (10 örneklem)
+[20:04:07 |   3326 sn] Bölüm 1 bitti
+[20:05:58 |   3438 sn] Isolation Forest ve LOF skorları hazır
+[20:12:21 |   3821 sn] Kat içi ilk 20 silindi: F1 0.6489 ± 0.0158, ROC-AUC 0.8472 ± 0.0074 (10 bölme, 378 sn)
+[20:16:02 |   4041 sn] Aykırı %1 silindi: F1 0.6469 ± 0.0152, ROC-AUC 0.8470 ± 0.0070 (10 bölme, 221 sn)
+[20:19:32 |   4252 sn] Aykırı %5 silindi: F1 0.6460 ± 0.0153, ROC-AUC 0.8458 ± 0.0070 (10 bölme, 211 sn)
+[20:23:33 |   4492 sn] Aykırılık işaretlendi: F1 0.6430 ± 0.0150, ROC-AUC 0.8437 ± 0.0071 (10 bölme, 240 sn)
+[20:27:37 |   4737 sn] 5x2 testi, En aykırı %1 silindi: t=0.04, p=0.973
+[20:30:14 |   4894 sn] 5x2 testi, Skor ve bayrak eklendi: t=-0.61, p=0.567
+[20:30:15 |   4894 sn] Bölüm 2 bitti
+[20:30:17 |   4896 sn] Alt gruplarda hata oranları hesaplandı (25 test katı)
+[20:32:50 |   5050 sn] Bölüm 3 bitti
+[20:36:40 |   5280 sn] + küme etiketi: F1 0.6492 ± 0.0159, ROC-AUC 0.8455 ± 0.0077 (10 bölme, 209 sn)
+[20:40:37 |   5516 sn] + merkezlere uzaklık: F1 0.6349 ± 0.0146, ROC-AUC 0.8377 ± 0.0069 (10 bölme, 237 sn)
+[20:42:41 |   5641 sn] 5x2 testi, + küme etiketi: t=2.16, p=0.083
+[20:44:58 |   5778 sn] 5x2 testi, + merkezlere uzaklık: t=-2.32, p=0.068
+[20:47:28 |   5928 sn] Küme başına ayrı model: F1 0.6495 ± 0.0142, ROC-AUC 0.8416 ± 0.0091 (10 bölme, 150 sn)
+[20:49:03 |   6023 sn] 5x2 testi, ayrı modeller: ortalama fark -0.0012 ± 0.0035, t=-0.37, p=0.723
+[20:49:04 |   6023 sn] Ek paket 1 bitti
+[20:49:06 |   6025 sn] Defter bitti
